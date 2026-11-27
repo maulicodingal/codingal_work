@@ -10,4 +10,4 @@ for i in range(1, exponent + 1):
     result = result * base
     print("Step", i, ": result =", result)
 
-print("\n answer:", base, "to the power", exponent, " = ", result)
+print("\n answer:", base, "to the power", exponent, " = ", result) 
