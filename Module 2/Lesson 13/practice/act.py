@@ -11,3 +11,21 @@ n = int(input("Enter the value of n: "))
 for mauli in range(n): 
     for dhiman in range(n):
         print
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+for i in range(n):
+    for j in range(n):
+        print("")
